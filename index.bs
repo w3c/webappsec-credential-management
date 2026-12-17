@@ -992,11 +992,11 @@ spec:css-syntax-3;
     MegaCorp, Inc. wishes to support signing into multiple user accounts at once. In order to ensure
     that the user gets a chance to select a different credential, MegaCorp, Inc. can call {{get()}}
     with a {{CredentialRequestOptions/mediation}} member set to
-    "{{CredentialMediationRequirement/required}}" in order to ensure that that credentials aren't
+    "{{CredentialMediationRequirement/required}}" in order to ensure that credentials aren't
     returned automatically in response to clicking on an "Add account" button:
 
     <pre>
-      document.querySelector('#switch-button').addEventListener('click', e =&gt; {
+      document.querySelector('#switch-button').addEventListener('click', async e =&gt; {
         var c = await navigator.<a for="Navigator" attribute>credentials</a>.<a for="CredentialsContainer" method lt="get()">get</a>({
           ...,
           <a for="CredentialRequestOptions" dict-member>mediation</a>: '<a for="CredentialMediationRequirement" enum-value>required</a>'
