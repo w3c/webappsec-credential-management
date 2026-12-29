@@ -2497,7 +2497,7 @@ spec:css-syntax-3;
 
   When performing feature detection for a given credential type, developers are encouraged to verify
   that the relevant {{Credential}} specialization is present, rather than relying on the presence of
-  `navigator.credentals`. The latter verifies the existence of the API itself, but does not ensure
+  `navigator.credentials`. The latter verifies the existence of the API itself, but does not ensure
   that the specific kind of credential necessary for a given site is supported. For example, if a
   given site requires passwords, checking `if (window.PasswordCredential)` is the most effective
   verification of support.
