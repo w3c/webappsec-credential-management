@@ -1512,7 +1512,7 @@ spec:css-syntax-3;
   ### Post-sign-in Confirmation ### {#examples-post-signin}
 
   To ensure that users are offered to store new credentials after a successful sign-in, they can
-  to be passed to {{CredentialsContainer/store()}}.
+  be passed to {{CredentialsContainer/store()}}.
 
   <div class="example">
     If a user is signed in by submitting the credentials to a sign-in endpoint via
