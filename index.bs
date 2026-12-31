@@ -2204,7 +2204,7 @@ spec:css-syntax-3;
   credentials may be provided without presenting the user with a UI requesting a decision.
 
   Here we'll spell out a few requirements that hold for all [=credential type registry/credential types=], but note that there's
-  a good deal of latitude left up to the user agent (which is in a priviliged position to assist
+  a good deal of latitude left up to the user agent (which is in a privileged position to assist
   the user). Moreover, specific credential types may have distinct requirements that exceed the
   requirements laid out more generally here.
 
@@ -2218,7 +2218,7 @@ spec:css-syntax-3;
       example, the user agent could display a "Save this credential?" dialog box to the user in
       response to each call to {{store()}}. 
 
-      User consent MAY be inferred if a user agent chooses to offer a persistant grant of consent
+      User consent MAY be inferred if a user agent chooses to offer a persistent grant of consent
       in the form of an "Always save passwords" option (though we'd suggest that user agents should
       err on the side of something more narrowly scoped: perhaps "Always save _generated_
       passwords.", or "Always save passwords for this site.").
