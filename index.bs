@@ -405,7 +405,7 @@ spec:css-syntax-3;
   * Each [=credential type registry/credential type=] must be unique amongst the set of [=credential type registry/credential types=].
 
   * Each registry entry must state the [=dictionary member=] [=identifier=] (known as the [=credential type registry/Options Member Identifier=] in the registry) used in the
-    credential specification's extentions of {{CredentialCreationOptions}} and
+    credential specification's extensions of {{CredentialCreationOptions}} and
     {{CredentialRequestOptions}}.
 
   * Each registry entry must state the [=credential type registry/Appropriate Interface Object=] [=identifier=] for the
@@ -1401,7 +1401,7 @@ spec:css-syntax-3;
 
     1.  Let |p| be [=a new promise=].
 
-    1.  Run the following seps [=in parallel=]:
+    1.  Run the following steps [=in parallel=]:
 
         1.  Set |origin|'s [=origin/prevent silent access flag=] in the [=credential store=].
 
@@ -2235,7 +2235,7 @@ spec:css-syntax-3;
   access flag=] in the [=credential store=] is set to `true`. Users MAY choose to grant an
   origin persistent access to credentials (perhaps in the form of a "Stay signed into this site."
   option), which would set this flag to `false`. In this case, the user would always be signed into
-  that site, which is desirable from the perspective of usability and convinience, but which
+  that site, which is desirable from the perspective of usability and convenience, but which
   might nevertheless have surprising implications (consider a user agent which syncs this flag's
   state across devices, for instance).
 
@@ -2408,7 +2408,7 @@ spec:css-syntax-3;
 
   For example {{PasswordCredential}}'s
   {{PasswordCredential/[[CollectFromCredentialStore]](origin, options, sameOriginWithAncestors)}} method
-  will immedietely return an empty set if called from inside a {{Worker}}, or a non-[=top-level
+  will immediately return an empty set if called from inside a {{Worker}}, or a non-[=top-level
   browsing context=].
 
   ## Signing-Out ## {#security-signout}
